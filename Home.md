@@ -7,4 +7,4 @@ Staff incharge: Dr Shridhar iyer
 |Shreyas Bajantari|CS|Hno:1248 RC Nagar Belgaum|Playing and Travelling|![](https://github.com/E-divison-2022/Group-8-Repo/blob/main/WhatsApp%20Image%202022-05-17%20at%201.07.26%20PM.jpg)|
 |Bismilla Attar|EEE|Attar galli,shindhikurbet|Travelling|![image](https://user-images.githubusercontent.com/105478172/168780812-3add47a2-34f5-42be-9a68-db79e6120f72.png)
 ## Problem statement
-Exploration studio at KLE Tech Belagavi is in need of a smart garbage bin
+Restaurant owner wants a smart bin which senses the presence of person and opens the bin and also separates wet and dry waste
