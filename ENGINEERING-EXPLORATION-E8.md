@@ -1,1 +1,1 @@
-# Exploration studio at KLE Tech Belagavi is in need of a smart garbage bin
+# Restaurant owner wants a smart bin which senses the presence of person and opens the bin and also separates wet and dry waste
