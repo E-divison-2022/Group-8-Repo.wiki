@@ -1,5 +1,5 @@
 # ENGINEERING EXPLORATION E8
-### Welcome to the engineering exploration E8
+### Welcome to the KLE engineering exploration E8
 Staff incharge: Dr Shridhar iyer
 |Name|Branch|Address|Hobbies|Photo|
 |----|------|-------|-------|-----|
