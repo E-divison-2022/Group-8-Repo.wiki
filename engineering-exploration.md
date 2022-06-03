@@ -15,3 +15,16 @@ Restaurant owner wants a smart bin which senses the presence of person and opens
 |6| what dimensions do you require ?|       
 |7| Do you require any indications | yes. buzzer induced when the bin is full| Function|
 |8| what should be the opening mechanism?|flap opening upon robotic arm finding waste | Function |
+
+
+### 1.2 Basic survey and requirements
+
+            Table 2: Observation from a literature survey
+
+|SI NO| Observation from surveys| Requirements|
+|  1| Weight of the bin?| It should be easy to carry and transportable|
+| 2| Cost of the bin| Should be within budget|
+| 3| Separation of waste| Humidity sensors used to determine moisture content|
+| 4| Materials used| Should be non toxic and light weight|
+
+### 1.3 Identifying client's objectives
