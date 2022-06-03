@@ -1,4 +1,4 @@
-# 1.Problem Definition
+### # 1.Problem Definition
 ## Need statement :
 Restaurant owner wants a smart bin which senses the presence of person and opens the bin and also separates the wet and dry waste.
 ### 1.1 Question and answer 
@@ -34,6 +34,7 @@ Step 1: Prepare a list of design objectives
 
                  Table 3: Objectives identified
 
+
 | SI NO | Objectives|
 |-------|-----------|
 | 01| Garbage bin should be fully automatic|
@@ -56,3 +57,14 @@ step 1:Prepare a list of design constraints
  
 ### Problem definition version 1.2:-
 Design a fully automatic smart garbage bin which is battery based and portable,the budget being 3500 and it should have the capacity of 10 kgs and size should be around 3-3.5 feet.
+
+### 1.5 Establish Functions
+
+Step 1: Prepare a list of design functions.
+
+            Table 5: Identified functions
+
+| SI NO|       Functions   |
+|------|-------------------|
+|  1| Flap opening upon robotic arm finding waste|
+|2| Indication as to when the bin is full should be buzzer induced|
