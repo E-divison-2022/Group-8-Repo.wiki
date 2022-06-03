@@ -68,3 +68,7 @@ Step 1: Prepare a list of design functions.
 |------|-------------------|
 |  1| Flap opening upon robotic arm finding waste|
 |2| Indication as to when the bin is full should be buzzer induced|
+
+### Problem definition version 1.3:-
+Design a fully automatic smart garbage bin with 2 compartments,separation being sensor based.It should be battery based and portable
+
