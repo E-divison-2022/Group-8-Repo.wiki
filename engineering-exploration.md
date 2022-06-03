@@ -43,3 +43,16 @@ Step 1: Prepare a list of design objectives
  ### Problem definition version 1.1:-
 Design a fully automatic smart garbage bin which is able to separate wet and dry waste based on sensors and which is battery based and portable.
 
+### 1.4 Identify constraints
+step 1:Prepare a list of design constraints
+    
+           Table 4: Identified constraints
+
+|SI.NO| Constraints |
+|-----|-------------|
+|01| Budget of the bin should be within 3500|
+|02| Capacity of the bin is around 10 kgs|
+|03| Size of the bin is 3-3.5 feet|
+ 
+### Problem definition version 1.2:-
+Design a fully automatic smart garbage bin which is battery based and portable,the budget being 3500 and it should have the capacity of 10 kgs and size should be around 3-3.5 feet.
