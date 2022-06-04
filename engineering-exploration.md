@@ -12,10 +12,9 @@ Restaurant owner wants a smart bin which senses the presence of person and opens
 |  3| Should the bin be fixed or portable?| Portable| Objective|
 |  4  | What should be the budget of the bin?| should be within 3500 |Constraint|
 |  5 | what capacity of the bin are you aiming for? | around 10 kgs| Constraint|
-| 6| what should be the required size of the bin?| around 3-3.5 feet  |Constraint|
-|7| what dimensions do you require ?|       
-|8| Do you require any indications | yes. buzzer induced when the bin is full| Function|
-|9| what should be the opening mechanism?|flap opening upon robotic arm finding waste | Function |
+| 6| what should be the required size of the bin?| around 3-3.5 feet  |Constraint|       
+|7| Do you require any indications | yes. buzzer induced when the bin is full| Function|
+|8| what should be the opening mechanism?|flap opening upon robotic arm finding waste | Function |
 
 
 ### 1.2 Basic survey and requirements
@@ -70,5 +69,5 @@ Step 1: Prepare a list of design functions.
 |2| Indication as to when the bin is full should be buzzer induced|
 
 ### Problem definition version 1.3:-
-Design a fully automatic smart garbage bin with 2 compartments,separation being sensor based.It should be battery based and portable
+Design a fully automatic smart garbage bin with 2 compartments,separation being humidity sensor based.It should be battery based and portable,budget being rupees 3500 whilst having the capacity of 10 kgs and size should be around 3-3.5 feet. The opening mechanism will be that of the flap opening upon the robotic arm finding waste,indication given as to when the bin is full should be buzzer induced.
 
