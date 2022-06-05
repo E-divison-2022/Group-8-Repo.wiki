@@ -16,5 +16,11 @@
        
 ![WhatsApp Image 2022-06-04 at 7 16 19 PM](https://user-images.githubusercontent.com/105476863/172040060-63a6c36c-c0a9-4171-a3b4-9224e961d5a1.jpeg)
 
+### 2.3 Function Clustering
+
+![image](https://user-images.githubusercontent.com/105478172/172042872-d63295f2-19f2-4d00-9187-672d63b53e71.png)
+
+
 fig 1: function tree of smart garbage bin
+
                        
