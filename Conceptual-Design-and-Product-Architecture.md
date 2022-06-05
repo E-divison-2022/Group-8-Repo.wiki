@@ -35,7 +35,8 @@ fig 1: function tree of smart garbage bin
 |SI NO| Functions| means 1| means 2|
 |-----|----------|--------|--------|
 | 1| Finding waste|![robotic arm](https://user-images.githubusercontent.com/105476524/172059629-0fa1fd72-3797-4898-bd20-3bbca1dac3a8.jpg)| |
-| 2| Collection of waste|
+| 2| Collection of waste|![compartments](https://user-images.githubusercontent.com/105476524/172060214-9cd4a25d-3f2f-4d4c-bbbb-5810fe4a8015.png)| |
+| 3| Waste being separated|
                      
 
                        
