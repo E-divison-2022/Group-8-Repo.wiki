@@ -6,8 +6,8 @@
 
 | SI NO| Functions|
 |------|----------| 
-| 1| Collection of waste|
-|2| Flap opening upon finding waste|
+| 1| Finding waste|
+|2|  Collection of waste|
 |3| Waste being separated|
 |4| Plastic mesh over compartment to be triggered if waste found to be misplaced|
 |5| Indication to be given as to when the bin is full|
@@ -34,7 +34,8 @@ fig 1: function tree of smart garbage bin
 
 |SI NO| Functions| means 1| means 2|
 |-----|----------|--------|--------|
-| 1| Collection of waste|
+| 1| Finding waste|![robotic arm](https://user-images.githubusercontent.com/105476524/172059629-0fa1fd72-3797-4898-bd20-3bbca1dac3a8.jpg)| |
+| 2| Collection of waste|
                      
 
                        
