@@ -12,7 +12,7 @@
 |4| Plastic mesh over compartment to be triggered if waste found to be misplaced using buzzer|
 |5| Indication given as to when the bin is full should be buzzer induced|
 
-### 2.3 Function tree 
+### 2.2 Function tree 
        
 ![WhatsApp Image 2022-06-04 at 7 16 19 PM](https://user-images.githubusercontent.com/105476863/172040060-63a6c36c-c0a9-4171-a3b4-9224e961d5a1.jpeg)
 
