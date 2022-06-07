@@ -15,14 +15,14 @@
 
 ### 2.2 Function tree 
        
-![WhatsApp Image 2022-06-04 at 7 16 19 PM](https://user-images.githubusercontent.com/105476863/172040060-63a6c36c-c0a9-4171-a3b4-9224e961d5a1.jpeg)
+<img src="https://user-images.githubusercontent.com/105476863/172040060-63a6c36c-c0a9-4171-a3b4-9224e961d5a1.jpeg" height=600 width=600>
 
 
 fig 1: function tree of smart garbage bin
 
 ### 2.3 Function Clustering
 
-![image](https://user-images.githubusercontent.com/105478172/172042872-d63295f2-19f2-4d00-9187-672d63b53e71.png)
+<img src="https://user-images.githubusercontent.com/105478172/172042872-d63295f2-19f2-4d00-9187-672d63b53e71.png" width=600 height=600>
        
  fig 2: Functional tree
 
@@ -36,7 +36,7 @@ fig 1: function tree of smart garbage bin
 
 |SI NO| Functions| means 1| means 2|
 |-----|----------|--------|--------|
-| 1| Picking waste|<img src="https://user-images.githubusercontent.com/105476524/172059629-0fa1fd72-3797-4898-bd20-3bbca1dac3a8.jpg" width=200 height=200>| |
+| 1| Picking waste|<img src="https://user-images.githubusercontent.com/105476524/172059629-0fa1fd72-3797-4898-bd20-3bbca1dac3a8.jpg" width=200 height=200>|<img src="https://user-images.githubusercontent.com/105476524/172417834-73c250e3-5806-4692-a72e-a6b6699657eb.jpg" width=200 height=200> |
 |2| Opening of bin|<img src="https://user-images.githubusercontent.com/105476524/172059607-9a83e6d0-de94-4f5e-94ad-abd9a00fda32.jpg" width=200 height=200>| |
 | 2| Collection of waste|<img src="https://user-images.githubusercontent.com/105476524/172060214-9cd4a25d-3f2f-4d4c-bbbb-5810fe4a8015.png" width=200 height=200>|<img src="https://user-images.githubusercontent.com/105476524/172415870-84be5b6f-87e2-47eb-ba32-af3aedb95345.jpg" height=200 width=200>|
 | 3| Separation into wet and dry waste|<img src="https://user-images.githubusercontent.com/105476524/172059622-8374cc56-f09e-48ca-ac4b-89c43ef791ec.jpg" width=200 height=200>|<img src="https://user-images.githubusercontent.com/105476524/172312395-72c18eba-eaf0-4024-8322-038e856def25.jpg" width=200 width=200>|
@@ -50,4 +50,4 @@ fig 1: function tree of smart garbage bin
 2.6.1 Concept 1
 
 
-![image](https://user-images.githubusercontent.com/105478172/172428461-d8a22631-1c65-49e6-bf6a-33bd7b1cc203.png)
+<img src="https://user-images.githubusercontent.com/105478172/172428461-d8a22631-1c65-49e6-bf6a-33bd7b1cc203.png" width=400 height=400>
