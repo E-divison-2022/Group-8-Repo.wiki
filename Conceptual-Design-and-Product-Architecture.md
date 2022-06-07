@@ -37,7 +37,7 @@ fig 1: function tree of smart garbage bin
 |SI NO| Functions| means 1| means 2|
 |-----|----------|--------|--------|
 | 1| Picking waste|<img src="https://user-images.githubusercontent.com/105476524/172059629-0fa1fd72-3797-4898-bd20-3bbca1dac3a8.jpg" width=200 height=200>|<img src="https://user-images.githubusercontent.com/105476524/172417834-73c250e3-5806-4692-a72e-a6b6699657eb.jpg" width=200 height=200> |
-|2| Opening of bin|<img src="https://user-images.githubusercontent.com/105476524/172059607-9a83e6d0-de94-4f5e-94ad-abd9a00fda32.jpg" width=200 height=200>| |
+|2| Opening of bin|<img src="https://user-images.githubusercontent.com/105476524/172059607-9a83e6d0-de94-4f5e-94ad-abd9a00fda32.jpg" width=200 height=200>|<img src="https://user-images.githubusercontent.com/105476524/172417904-c4180ace-9567-4cf6-890a-1b0e1eda2d22.jpg" width=200 height=200>|
 | 2| Collection of waste|<img src="https://user-images.githubusercontent.com/105476524/172060214-9cd4a25d-3f2f-4d4c-bbbb-5810fe4a8015.png" width=200 height=200>|<img src="https://user-images.githubusercontent.com/105476524/172415870-84be5b6f-87e2-47eb-ba32-af3aedb95345.jpg" height=200 width=200>|
 | 3| Separation into wet and dry waste|<img src="https://user-images.githubusercontent.com/105476524/172059622-8374cc56-f09e-48ca-ac4b-89c43ef791ec.jpg" width=200 height=200>|<img src="https://user-images.githubusercontent.com/105476524/172312395-72c18eba-eaf0-4024-8322-038e856def25.jpg" width=200 width=200>|
 |4| Plastic mesh over compartment to be triggered if waste found to be misplaced|<img src="https://user-images.githubusercontent.com/105476524/172059612-f07ceb78-f91e-4b8c-8997-d4b2b78687f9.jpg" width=200 height=200>|  |                 
