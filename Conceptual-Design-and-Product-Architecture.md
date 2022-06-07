@@ -34,10 +34,10 @@ fig 1: function tree of smart garbage bin
 
 |SI NO| Functions| means 1| means 2|
 |-----|----------|--------|--------|
-| 1| Finding waste|![robotic arm](https://user-images.githubusercontent.com/105476524/172059629-0fa1fd72-3797-4898-bd20-3bbca1dac3a8.jpg)| |
-|2| Opening of bin|
+| 1| Picking waste|![robotic arm](https://user-images.githubusercontent.com/105476524/172059629-0fa1fd72-3797-4898-bd20-3bbca1dac3a8.jpg)| |
+|2| Opening of bin|![motion sensor](https://user-images.githubusercontent.com/105476524/172059607-9a83e6d0-de94-4f5e-94ad-abd9a00fda32.jpg)||
 | 2| Collection of waste|![compartments](https://user-images.githubusercontent.com/105476524/172060214-9cd4a25d-3f2f-4d4c-bbbb-5810fe4a8015.png)| |
-| 3| Waste being separated|![humidity-sensor-](https://user-images.githubusercontent.com/105476524/172059622-8374cc56-f09e-48ca-ac4b-89c43ef791ec.jpg)
-|4| Plastic mesh over compartment to be triggered if waste found to be misplaced|![piezo-buzzer-01-](https://user-images.githubusercontent.com/105476524/172059612-f07ceb78-f91e-4b8c-8997-d4b2b78687f9.jpg)|                     
+| 3| Separation into wet and dry waste|![humidity-sensor-](https://user-images.githubusercontent.com/105476524/172059622-8374cc56-f09e-48ca-ac4b-89c43ef791ec.jpg)| |
+|4| Plastic mesh over compartment to be triggered if waste found to be misplaced|![piezo-buzzer-01-](https://user-images.githubusercontent.com/105476524/172059612-f07ceb78-f91e-4b8c-8997-d4b2b78687f9.jpg)|  |                 
 |5| Indication to be given as to when the bin is full|
                        
