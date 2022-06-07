@@ -17,12 +17,6 @@
        
 ![WhatsApp Image 2022-06-04 at 7 16 19 PM](https://user-images.githubusercontent.com/105476863/172040060-63a6c36c-c0a9-4171-a3b4-9224e961d5a1.jpeg)
 
-### 2.6 Concept Generation
-
-2.6.1 Concept 1
-
-![image](https://user-images.githubusercontent.com/105478172/172427413-048695d7-9835-4001-9e74-3066721c618d.png)
-
 
 fig 1: function tree of smart garbage bin
 
