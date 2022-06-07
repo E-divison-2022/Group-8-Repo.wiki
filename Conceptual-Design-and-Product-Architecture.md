@@ -39,5 +39,5 @@ fig 1: function tree of smart garbage bin
 | 2| Collection of waste|![compartments](https://user-images.githubusercontent.com/105476524/172060214-9cd4a25d-3f2f-4d4c-bbbb-5810fe4a8015.png)| |
 | 3| Separation into wet and dry waste|![humidity-sensor-](https://user-images.githubusercontent.com/105476524/172059622-8374cc56-f09e-48ca-ac4b-89c43ef791ec.jpg)| |
 |4| Plastic mesh over compartment to be triggered if waste found to be misplaced|![piezo-buzzer-01-](https://user-images.githubusercontent.com/105476524/172059612-f07ceb78-f91e-4b8c-8997-d4b2b78687f9.jpg)|  |                 
-|5| Indication to be given as to when the bin is full|
+|5| Indication to be given as to when the bin is full|![buzzerrrr](https://user-images.githubusercontent.com/105476524/172307200-8fa9bdf9-c66e-478f-8207-7e8f98ae573d.jpeg)|  |
                        
