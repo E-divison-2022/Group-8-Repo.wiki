@@ -36,7 +36,7 @@ fig 1: function tree of smart garbage bin
 |-----|----------|--------|--------|
 | 1| Finding waste|![robotic arm](https://user-images.githubusercontent.com/105476524/172059629-0fa1fd72-3797-4898-bd20-3bbca1dac3a8.jpg)| |
 | 2| Collection of waste|![compartments](https://user-images.githubusercontent.com/105476524/172060214-9cd4a25d-3f2f-4d4c-bbbb-5810fe4a8015.png)| |
-| 3| Waste being separated|
-                     
-
+| 3| Waste being separated|![humidity-sensor-](https://user-images.githubusercontent.com/105476524/172059622-8374cc56-f09e-48ca-ac4b-89c43ef791ec.jpg)
+|4| Plastic mesh over compartment to be triggered if waste found to be misplaced|                     
+|5| Indication to be given as to when the bin is full|
                        
