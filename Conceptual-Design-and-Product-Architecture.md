@@ -43,3 +43,8 @@ fig 1: function tree of smart garbage bin
 |4| Plastic mesh over compartment to be triggered if waste found to be misplaced|<img src="https://user-images.githubusercontent.com/105476524/172059612-f07ceb78-f91e-4b8c-8997-d4b2b78687f9.jpg" width=200 height=200>|  |                 
 |5| Indication to be given as to when the bin is full|<img src="https://user-images.githubusercontent.com/105476524/172307200-8fa9bdf9-c66e-478f-8207-7e8f98ae573d.jpeg" width=200 height=200>|<img src="https://user-images.githubusercontent.com/105476524/172307648-692cd7d8-b5d1-48c8-9d75-ddb4a3270275.jpg" width=200 height=200>|
                        
+### 2.6 Concept Generation
+
+2.6.1 Concept 1
+
+![image](https://user-images.githubusercontent.com/105478172/172428461-d8a22631-1c65-49e6-bf6a-33bd7b1cc203.png)
