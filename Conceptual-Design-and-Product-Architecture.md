@@ -6,9 +6,10 @@
 
 | SI NO| Functions|
 |------|----------| 
-| 1| Finding waste|
-|2|  Collection of waste|
-|3| Waste being separated|
+| 1| Picking waste|
+|2| Opening of bin|
+|3| Collection of waste|
+|4| Separation into wet and dry waste|
 |4| Plastic mesh over compartment to be triggered if waste found to be misplaced|
 |5| Indication to be given as to when the bin is full|
 
