@@ -10,7 +10,7 @@ Restaurant owner wants a smart bin which senses the presence of person and opens
 |  1   | Should the machine be fully automatic or semi automatic? | machine should be fully automatic | Objective |
 |  2   | should the bin be battery operated or power supply ? | Battery based |Objective|
 |  3| Should the bin be fixed or portable?| Portable| Objective|
-|  4  | What should be the budget of the bin?| Should be within 3500 |Constraint|
+|  4  | What should be the budget of the bin?| Should be within rupees 3500 |Constraint|
 |  5 | what capacity of the bin are you aiming for? | 10 kgs| Constraint|
 | 6| what should be the required size of the bin?| Height is 4 feet and width 2 feet  |Constraint|       
 |7| Do you require any indications | Yes. buzzer induced when the bin is full| Function|
@@ -55,7 +55,7 @@ step 1:Prepare a list of design constraints
 |03| Size of the bin is 4 feet in height and 2 feet in width|
  
 ### Problem definition version 1.2:-
-Design a fully automatic smart garbage bin which is able to separate wet and dry waste using sensors,is battery operated and portable.It should be within the budget of 3500 having a capacity of 10 kgs with a height of 4 feet and width of 2 feet.
+Design a fully automatic smart garbage bin which is able to separate wet and dry waste using sensors,is battery operated and portable.It should be within the budget of rupees 3500 having a capacity of 10 kgs with a height of 4 feet and width of 2 feet.
 
 ### 1.5 Establish Functions
 
@@ -69,5 +69,5 @@ Step 1: Prepare a list of design functions.
 |2| Indication given as to when the bin is full should be buzzer induced|
 
 ### Problem definition version 1.3:-
-Design a fully automatic smart garbage bin which separates wet and dry waste using sensors,is battery operated and portable. It should be within the budget of 3500,having a capacity of 10 kgs with 4 feet in height and 2 feet in width. The opening mechanism of the bin should be that of the flap opening upon robotic arm finding waste using sensors. Indication to be given as to when the bin is full should be buzzer induced.
+Design a fully automatic smart garbage bin which separates wet and dry waste using sensors,is battery operated and portable. It should be within the budget of  rupees 3500,having a capacity of 10 kgs with 4 feet in height and 2 feet in width. The opening mechanism of the bin should be that of the flap opening upon robotic arm finding waste using sensors. Indication to be given as to when the bin is full should be buzzer induced.
 
