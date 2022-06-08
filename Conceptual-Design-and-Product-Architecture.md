@@ -51,3 +51,12 @@ fig 1: function tree of smart garbage bin
 
 
 <img src="https://user-images.githubusercontent.com/105478172/172428461-d8a22631-1c65-49e6-bf6a-33bd7b1cc203.png" width=400 height=400>
+  
+Fig 1: Conceptual design 1
+
+
+Concept 2 
+
+<img src="https://user-images.githubusercontent.com/105476524/172660901-1dabb42d-4463-47d7-99a8-5b0ced60afdd.jpeg" width=400 height=400>
+
+Fig 2: Conceptual design 2
