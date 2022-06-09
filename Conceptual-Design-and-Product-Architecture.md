@@ -60,3 +60,9 @@ Concept 2
 <img src="https://user-images.githubusercontent.com/105476524/172660901-1dabb42d-4463-47d7-99a8-5b0ced60afdd.jpeg" width=400 height=400>
 
 Fig 2: Conceptual design 2
+
+
+concept 3
+
+<img src="https://github.com/E-divison-2022/Group-8-Repo/blob/main/49d440c7-b104-406c-b6b1-42d03f5b8f66%20(1)sh.jpg" width=400 height=400>
+
