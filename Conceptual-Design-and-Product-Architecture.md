@@ -66,3 +66,4 @@ concept 3
 
 <img src="https://github.com/E-divison-2022/Group-8-Repo/blob/main/49d440c7-b104-406c-b6b1-42d03f5b8f66%20(1)sh.jpg" width=400 height=400>
 
+Fig 3: Conceptual design 3
