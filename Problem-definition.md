@@ -19,7 +19,7 @@ Restaurant owner wants a smart bin which senses the presence of person and opens
 
 ### 1.2 Basic survey and requirements
 
-            Table 2: Observation from a literature survey
+            Table 2: Observation from a survey
 
 |SI NO| Observation from surveys| Requirements|
 |-----|-------------------------|-------------|
