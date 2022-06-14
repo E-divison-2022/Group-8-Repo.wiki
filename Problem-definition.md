@@ -7,7 +7,7 @@ Restaurant owner wants a smart bin which senses the presence of person and opens
 
 |SL NO |  Questions |  Answers  |  Objective /Function/ Constraint |
 |------|------------|-----------|----------------------------------|
-|  1   | Should the machine be fully automatic or semi automatic? | machine should be fully automatic | Objective |
+|  1   | Should the machine be fully automatic or semi automatic? | Machine should be fully automatic | Objective |
 |  2   | Should the bin be battery operated or power supply ? | Battery based |Objective|
 |  3| Should the bin be fixed or portable?| Portable| Objective|
 |  4  | What should be the budget of the bin?| Should be within rupees 3500 |Constraint|
