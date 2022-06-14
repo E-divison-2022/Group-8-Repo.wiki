@@ -15,7 +15,7 @@
 
 ### 2.2 Function tree 
        
-<img src="https://user-images.githubusercontent.com/105476863/172040060-63a6c36c-c0a9-4171-a3b4-9224e961d5a1.jpeg" height=600 width=600>
+<img src="https://user-images.githubusercontent.com/105476524/173509234-492827c5-0879-44ba-9695-8cd60d8ae1fa.jpeg" height=600 width=600>
 
 
 fig 1: function tree of smart garbage bin
