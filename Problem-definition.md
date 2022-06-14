@@ -23,7 +23,7 @@ Restaurant owner wants a smart bin which senses the presence of person and opens
 
 |SI NO| Observation from surveys| Requirements|
 |-----|-------------------------|-------------|
-|  1| Weight of the bin?| It should be easy to carry and transportable|
+|  1| Weight of the bin?| It should be easy to carry and portable|
 | 2| Cost of the bin| Should be within rupees 3500|
 | 3| Separation of waste| Humidity sensors used to determine moisture content|
 | 4| Materials used| Should be non toxic and light weight|
