@@ -49,10 +49,9 @@ fig 1: function tree of smart garbage bin
 
 2.6.1 Concept 1
 
-
-<img src="https://user-images.githubusercontent.com/105478172/172428461-d8a22631-1c65-49e6-bf6a-33bd7b1cc203.png" width=400 height=400>
+![image](https://user-images.githubusercontent.com/105478172/174119232-8815e989-ff7a-4951-9348-f9267956996a.png)
   
-Fig 1: Conceptual design 1
+
 
 
 Concept 2 
