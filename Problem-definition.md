@@ -64,9 +64,9 @@ Step 1: Prepare a list of design functions.
 
 | SI NO|       Functions   |
 |------|-------------------|
-|  1| Flap opening upon robotic arm finding waste using sensors|
+|  1| By using flaping tray finding waste using sensors|
 |2| Indication given as to when the bin is full should be buzzer induced|
 
 ### Problem definition version 1.3:-
-Design a fully automatic smart garbage bin which separates wet and dry waste using sensors which is battery operated and portable. It should be within the budget of  rupees 3500,having a capacity of 10 kgs with dimensions of 4 feet in height and 2 feet in width. The opening mechanism of the bin should be that of the flap opening upon robotic arm finding waste using sensors. Indication to be given as to when the bin is full should be buzzer induced.
+Design a fully automatic smart garbage bin which separates wet and dry waste using sensors which is battery operated and portable. It should be within the budget of  rupees 3500,having a capacity of 10 kgs with dimensions of 4 feet in height and 2 feet in width. The opening mechanism of the bin should be that by using flaping tray and finding waste using sensors. Indication to be given as to when the bin is full should be buzzer induced.
 
