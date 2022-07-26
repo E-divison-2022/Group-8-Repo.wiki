@@ -69,7 +69,9 @@ concept 3
 Fig 3: Conceptual design 3
 
 concept 4
+<[image]"https://user-images.githubusercontent.com/105476863/180972307-1cbc8411-0b72-4181-a234-88b936e04cdc.png"width=400 height=400>
 
-<img src="https://github.com/E-divison-2022/Group-8-Repo/blob/main/864723df-6e6f-4319-8188-7a2984aebd0e.jpg" width=400 height=400>
+
+
 
 Fig 4: Conceptual design 4
