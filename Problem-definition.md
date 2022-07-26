@@ -14,7 +14,6 @@ Restaurant owner wants a smart bin which senses the presence of person and opens
 |  5 | What capacity of the bin are you aiming for? | 10 kgs| Constraint|
 | 6| What should be the required size of the bin?| Height is 4 feet and width 3 feet  |Constraint|       
 |7| Do you require any indications | Yes. buzzer induced when the bin is full| Function|
-|8| What should be the opening mechanism?|Flap opening upon robotic arm finding waste | Function |
 
 
 ### 1.2 Basic survey and requirements
