@@ -70,7 +70,7 @@ Fig 3: Conceptual design 3
 
 concept 4
 
-![WhatsApp Image 2022-07-26 at 2 48 40 PM (1)](https://user-images.githubusercontent.com/105476863/180973911-6a63dd7f-224e-40bb-bb15-9bb7bc4e6272.jpg)
+<img src="https://user-images.githubusercontent.com/105476524/182015323-2463df39-69d2-4401-8299-ce98dd109bc6.jpeg" width=400 height=400>
 
 
 Fig 4: Conceptual design 4
