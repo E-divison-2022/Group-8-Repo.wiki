@@ -8,12 +8,11 @@ Restaurant owner wants a smart bin which senses the presence of person and opens
 |SL NO |  Questions |  Answers  |  Objective /Function/ Constraint |
 |------|------------|-----------|----------------------------------|
 |  1   | Should the machine be fully automatic or semi automatic? | Machine should be semi automatic | Objective |
-|  2   | Should the bin be battery operated or power supply ? | Battery based |Objective|
-|  3| Should the bin be fixed or portable?| fixed| Objective|
-|  4  | What should be the budget of the bin?| Should be within rupees 3500 |Constraint|
-|  5 | What capacity of the bin are you aiming for? | 10 kgs| Constraint|
-| 6| What should be the required size of the bin?| Height is 4 feet and width 3 feet  |Constraint|       
-|7| Do you require any indications | Yes. buzzer induced when the bin is full| Function|
+|  2| Should the bin be fixed or portable?| fixed| Objective|
+|  3  | What should be the budget of the bin?| Should be within rupees 3500 |Constraint|
+|  4 | What capacity of the bin are you aiming for? | 10 kgs| Constraint|
+| 5| What should be the required size of the bin?| Height is 4 feet and width 3 feet  |Constraint|       
+|6| How should waste be segregated? | soil moisture sensor to be used for segregation| Function|
 
 
 ### 1.2 Basic survey and requirements
