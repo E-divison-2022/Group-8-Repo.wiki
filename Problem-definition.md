@@ -22,7 +22,7 @@ Restaurant owner wants a smart bin which senses the presence of person and opens
 |SI NO| Observation from surveys| Requirements|
 |-----|-------------------------|-------------|
 |1| Cost of the bin| Should be within rupees 3500|
-| 2| Separation of waste| Humidity sensors used to determine moisture content|
+| 2| Separation of waste| soil moisture sensor used to determine moisture content|
 | 3| Materials used| Should be non toxic and light weight|
 
 ### 1.3 Identifying client's objectives
@@ -34,11 +34,10 @@ Step 1: Prepare a list of design objectives
 | SI NO | Objectives|
 |-------|-----------|
 | 01| Garbage bin should be semi automatic|
-| 02| Bin should be battery operated|
-| 03| Bin should be fixed|
+| 02| Bin should be fixed|
 
  ### Problem definition version 1.1:-
-Design a semi automatic smart garbage bin which is able to separate wet and dry waste using sensors and which is battery operated and fixed.
+Design a semi automatic smart garbage bin which is able to separate wet and dry waste using soil moisture sensor and is fixed.
 
 ### 1.4 Identify constraints
 step 1:Prepare a list of design constraints
@@ -52,7 +51,7 @@ step 1:Prepare a list of design constraints
 |03| Size of the bin is 4 feet in height and 2 feet in width|
  
 ### Problem definition version 1.2:-
-Design a semi automatic smart garbage bin which is able to separate wet and dry waste using sensors,is battery operated and fixed.It should be within the budget of rupees 3500 having a capacity of 10 kgs with dimensions of 4 feet in height and width of 2 feet.
+Design a semi automatic smart garbage bin which is able to separate wet and dry waste using soil moisture sensor and fixed.It should be within the budget of rupees 3500 having a capacity of 10 kgs with dimensions of 4 feet in height and width of 2 feet.
 
 ### 1.5 Establish Functions
 
@@ -62,9 +61,9 @@ Step 1: Prepare a list of design functions.
 
 | SI NO|       Functions   |
 |------|-------------------|
-|  1|Using flap tilting mechanism to separate wet and dry waste|
-|2| Indication given as to when the bin is full should be buzzer induced|
+|  1|Using tray tilting mechanism to separate wet and dry waste|
+|2| Detection of waste on tray should be done using IR sensor|
 
 ### Problem definition version 1.3:-
-Design a semi automatic smart garbage bin which separates wet and dry waste using sensors which is battery operated and fixed. It should be within the budget of  rupees 3500,having a capacity of 10 kgs with dimensions of 4 feet in height and 2 feet in width. The flap tilting mechanism using sensors is to be used while separating wet and dry waste. Indication to be given as to when the bin is full should be buzzer induced.
+Design a semi automatic smart garbage bin which separates wet and dry waste using soil moisture sensor and is fixed. It should be within the budget of  rupees 3500,having a capacity of 10 kgs with dimensions of 4 feet in height and 2 feet in width. The tray tilting mechanism using soil moisture sensor is to be used while separating wet and dry waste. Detection of waste on the tray should be done using IR sensor.
 
