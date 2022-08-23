@@ -1,6 +1,6 @@
 ### # 1.Problem Definition
 ## Need statement :
-Restaurant owner needs a smart garbage bin which separates wet and dry waste 
+Restaurant owner needs a smart garbage bin which senses the presence of person and separates wet and dry waste. 
 ### 1.1 Question and answer 
 
                        Table 1: Question and answers
