@@ -1,6 +1,6 @@
-###4.Calculation
+# 4.Calculation
 
-####Calculations
+## Calculations
 
 Servo Motor
 
@@ -11,4 +11,4 @@ Factor of safety(FOS)=1.2
 220*1.2=0.264A
 5V,0.264->Adapter
 
-##Torque calculation of Servo motor
+### ##Torque calculation of Servo motor
