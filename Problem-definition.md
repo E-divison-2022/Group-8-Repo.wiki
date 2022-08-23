@@ -1,6 +1,6 @@
 ### # 1.Problem Definition
 ## Need statement :
-Restaurant owner wants a smart bin which senses the presence of person and opens the bin and also separates the wet and dry waste.
+Design a semi-automatic smart garbage bin which separates the wet and dry waste using moisture sensor, and which is powered using external supply and remains fixed. It should be within the budget of Rs. 3500/-, with a maximum capacity of 5kgs, and dimensions of 4ft by 2ft. The flap tilting mechanism using servo motor is to be used while separating the wet and dry waste.
 ### 1.1 Question and answer 
 
                        Table 1: Question and answers
