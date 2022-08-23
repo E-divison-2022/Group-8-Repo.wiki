@@ -13,14 +13,14 @@
 
 ### 2.2 Function tree 
        
-<img src="https://user-images.githubusercontent.com/105476524/173509234-492827c5-0879-44ba-9695-8cd60d8ae1fa.jpeg" height=600 width=600>
+
 
 
 fig 1: function tree of smart garbage bin
 
 ### 2.3 Function Clustering
 
-<img src="https://user-images.githubusercontent.com/105478172/172042872-d63295f2-19f2-4d00-9187-672d63b53e71.png" width=600 height=600>
+<img src="https://user-images.githubusercontent.com/105476863/186102649-a78005aa-b725-4191-a1de-30ba828ba8a9.jpeg" width=600 height=400>
        
  fig 2: Functional tree
 
