@@ -1,6 +1,6 @@
 ### # 1.Problem Definition
 ## Need statement :
-Design a semi-automatic smart garbage bin which separates the wet and dry waste using moisture sensor, and which is powered using external supply and remains fixed. It should be within the budget of Rs. 3500/-, with a maximum capacity of 5kgs, and dimensions of 4ft by 2ft. The flap tilting mechanism using servo motor is to be used while separating the wet and dry waste.
+Restaurant owner needs a smart garbage bin which separates wet and dry waste 
 ### 1.1 Question and answer 
 
                        Table 1: Question and answers
@@ -11,7 +11,7 @@ Design a semi-automatic smart garbage bin which separates the wet and dry waste 
 |  2| Should the bin be fixed or portable?| fixed| Objective|
 |  3  | What should be the budget of the bin?| Should be within rupees 3500 |Constraint|
 |  4 | What capacity of the bin are you aiming for? | 2 kgs| Constraint|
-| 5| What should be the required size of the bin?| Height is 4 feet and width 2 feet  |Constraint|       
+| 5| What should be the required size of the bin?| Height is  1.5 feet and width 1 feet  |Constraint|       
 |6| How should waste be segregated? | soil moisture sensor to be used for segregation| Function|
 
 
@@ -47,11 +47,11 @@ step 1:Prepare a list of design constraints
 |SI.NO| Constraints |
 |-----|-------------|
 |01| Budget of the bin should be within 3500|
-|02| Capacity of the bin is 10 kgs|
-|03| Size of the bin is 4 feet in height and 2 feet in width|
+|02| Capacity of the bin is 2 kgs|
+|03| Size of the bin is 1.5 feet in height and 1 feet in width|
  
 ### Problem definition version 1.2:-
-Design a semi automatic smart garbage bin which is able to separate wet and dry waste using soil moisture sensor and fixed.It should be within the budget of rupees 3500 having a capacity of 10 kgs with dimensions of 4 feet in height and width of 2 feet.
+Design a semi automatic smart garbage bin which is able to separate wet and dry waste using soil moisture sensor and fixed.It should be within the budget of rupees 3500 having a capacity of 2 kgs with dimensions of 1.5 feet in height and width of 1 feet.
 
 ### 1.5 Establish Functions
 
@@ -65,5 +65,5 @@ Step 1: Prepare a list of design functions.
 |2| Detection of waste on tray should be done using IR sensor|
 
 ### Problem definition version 1.3:-
-Design a semi automatic smart garbage bin which separates wet and dry waste using soil moisture sensor and is fixed. It should be within the budget of  rupees 3500,having a capacity of 10 kgs with dimensions of 4 feet in height and 2 feet in width. The tray tilting mechanism using soil moisture sensor is to be used while separating wet and dry waste. Detection of waste on the tray should be done using IR sensor.
+Design a semi automatic smart garbage bin which separates wet and dry waste using soil moisture sensor and is fixed. It should be within the budget of  rupees 3500,having a capacity of 2 kgs with dimensions of 1.5 feet in height and 1 feet in width. The tray tilting mechanism using soil moisture sensor is to be used while separating wet and dry waste. Detection of waste on the tray should be done using IR sensor.
 
