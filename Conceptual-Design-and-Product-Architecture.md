@@ -13,7 +13,7 @@
 
 ### 2.2 Function tree 
 
-  <img src="https://user-images.githubusercontent.com/105476863/186102509-982fcd36-98f0-4901-b112-3a9ef8be3048.jpeg" width=600 height=400>
+  <img src="https://user-images.githubusercontent.com/105476863/186821732-4afdd11a-5560-4b19-af09-0637fd8a6585.jpeg" width=600 height=400>
 
 
 
