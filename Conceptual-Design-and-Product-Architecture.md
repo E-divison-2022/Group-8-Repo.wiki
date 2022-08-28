@@ -8,7 +8,7 @@
 |------|----------| 
 |1| Collection of waste|
 |2| detection of waste using IR sensor|
-|3| Separation into wet and dry waste|
+|3| Separation into wet and dry waste |
 
 
 ### 2.2 Function tree 
