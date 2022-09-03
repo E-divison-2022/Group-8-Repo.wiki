@@ -10,8 +10,7 @@ Mileage of bike =60Km/L.
 Fuel consumed in a year =2555/60 =42.583Litres.
 Annual cost =42.583*100 =4258.3 rupees.
 Yearly carbon foot print =42.583*2.2325=95.06 Kg of CO2.
-Member 02
-Lubna shaikh
+
 As in our hostel 4 tube lights are used i.e. 100w incandescent tube light
 Total usage= 10045
 =2kwh
