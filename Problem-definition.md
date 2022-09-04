@@ -34,10 +34,10 @@ Step 1: Prepare a list of design objectives
 | SI NO | Objectives|
 |-------|-----------|
 | 01| Garbage bin should be semi automatic|
-| 02| Bin should be fixed|
+| 02| Bin should be portable|
 
  ### Problem definition version 1.1:-
-Design a semi automatic smart garbage bin which is able to separate wet and dry waste using soil moisture sensor and is fixed.
+Design a semi automatic smart garbage bin which is able to separate wet and dry waste using soil moisture sensor and is portable.
 
 ### 1.4 Identify constraints
 step 1:Prepare a list of design constraints
