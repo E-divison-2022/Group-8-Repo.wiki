@@ -8,7 +8,7 @@ Restaurant owner needs a smart garbage bin which senses the presence of person a
 |SL NO |  Questions |  Answers  |  Objective /Function/ Constraint |
 |------|------------|-----------|----------------------------------|
 |  1   | Should the machine be fully automatic or semi automatic? | Machine should be semi automatic | Objective |
-|  2| Should the bin be fixed or portable?| fixed| Objective|
+|  2| Should the bin be fixed or portable?| Portable| Objective|
 |  3  | What should be the budget of the bin?| Should be within rupees 3500 |Constraint|
 |  4 | What capacity of the bin are you aiming for? | 2 kgs| Constraint|
 | 5| What should be the required size of the bin?| Height is  1.5 feet and width 1 feet  |Constraint|       
