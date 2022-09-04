@@ -35,9 +35,9 @@ fig 1: function tree of smart garbage bin
 
 |SI NO| Functions| means 1| means 2|means 3|means 4|
 |-----|----------|--------|--------|-------|-------|
-| 1| Collection of waste|<img src="https://user-images.githubusercontent.com/105476524/172060214-9cd4a25d-3f2f-4d4c-bbbb-5810fe4a8015.png" width=200 height=200>|<img src="https://user-images.githubusercontent.com/105476524/172415870-84be5b6f-87e2-47eb-ba32-af3aedb95345.jpg" height=200 width=200>|
-| 2| Separation into wet and dry waste|<img src="https://user-images.githubusercontent.com/105476524/172059622-8374cc56-f09e-48ca-ac4b-89c43ef791ec.jpg" width=200 height=200>|<img src="https://user-images.githubusercontent.com/105476863/186107355-eb141906-13b2-4f9b-827e-26b2bd69b930.jpg" width=200 height=200>|
-|3| Detection of waste placed|<img src="https://user-images.githubusercontent.com/105476524/188303301-179b697b-1276-4497-bf22-a2e74767f8bb.jpg" width=200 height=200>|
+| 1| Collection of waste|compartment<img src="https://user-images.githubusercontent.com/105476524/172060214-9cd4a25d-3f2f-4d4c-bbbb-5810fe4a8015.png" width=200 height=200>|compartment<img src="https://user-images.githubusercontent.com/105476524/172415870-84be5b6f-87e2-47eb-ba32-af3aedb95345.jpg" height=200 width=200>|
+| 2| Separation into wet and dry waste|temperature and humidity sensor<img src="https://user-images.githubusercontent.com/105476524/172059622-8374cc56-f09e-48ca-ac4b-89c43ef791ec.jpg" width=200 height=200>|FC-28 soil moisture senosr<img src="https://user-images.githubusercontent.com/105476863/186107355-eb141906-13b2-4f9b-827e-26b2bd69b930.jpg" width=200 height=200>|
+|3| Detection of waste placed|IR sensor<img src="https://user-images.githubusercontent.com/105476524/188303301-179b697b-1276-4497-bf22-a2e74767f8bb.jpg" width=200 height=200>|Inductive proximity sensor<img src="https://user-images.githubusercontent.com/105476524/188303280-4136e948-d8a5-4d1c-8859-f88e381759d2.jpg" width=200 height=200>|capacitive sensor<img src="https://user-images.githubusercontent.com/105476524/188303289-8d28b4a3-89dc-4e2b-b5d2-8a91bfbbfbd3.jpg" width=200 height=200>|ultrasonic sensor<img src="https://user-images.githubusercontent.com/105476524/188303296-69da6e1b-40ca-4c52-9782-5bc8ecdb067e.jpg" width=200 height=200>|
                        
 ### 2.6 Concept Generation
 
