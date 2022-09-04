@@ -21,7 +21,7 @@ fig 1: function tree of smart garbage bin
 
 ### 2.3 Function Clustering
 
-<img src="https://user-images.githubusercontent.com/105476863/186102649-a78005aa-b725-4191-a1de-30ba828ba8a9.jpeg" width=600 height=400>
+<img src="https://user-images.githubusercontent.com/105476524/188301641-61033eff-de10-47b9-a687-774ab22862ef.jpeg" width=600 height=400>
        
  fig 2: Functional tree
 
