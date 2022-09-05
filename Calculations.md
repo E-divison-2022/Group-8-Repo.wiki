@@ -12,7 +12,7 @@ Factor of safety(FOS)=1.2
 
 =220*1.2=264mA.
 
-5V,0.264->Adapter
+5V,Adapter
 
 
 ### Torque calculation of Servo motor
